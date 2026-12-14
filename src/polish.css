@@ -1,0 +1,138 @@
+/* =========================================================
+   Polish: nice shadows + complete mobile responsiveness
+   (yeh file sabse last me load hoti hai, isliye sab par override karti hai)
+   ========================================================= */
+
+/* ---------- Soft layered shadows ---------- */
+:root{
+  --sh-sm:0 1px 2px rgba(20,30,40,.08),0 2px 8px rgba(20,30,40,.08);
+  --sh-md:0 2px 4px rgba(20,30,40,.08),0 8px 20px rgba(20,30,40,.12);
+  --sh-lg:0 2px 4px rgba(10,20,30,.10),0 12px 24px rgba(10,20,30,.18),0 32px 64px -12px rgba(10,20,30,.38);
+}
+
+/* Booking box (+ calendar) on every hero */
+.vg-bw-panel,.vg-cal,.rm .rm-bw-panel,.rm .rm-cal,.ct .ct-bw-panel,.ct .ct-cal,
+.ab .ab-bw-panel,.ab .ab-cal,.am .am-bw-panel,.am .am-cal,.gl .gl-bw-panel,.gl .gl-cal{
+  border-radius:8px;
+  overflow:hidden;
+  box-shadow:0 0 0 1px rgba(255,255,255,.10),var(--sh-lg);
+}
+.vg-bw-title,.rm .rm-bw-title,.ct .ct-bw-title,.ab .ab-bw-title,.am .am-bw-title,.gl .gl-bw-title{
+  box-shadow:0 2px 6px rgba(0,0,0,.18);position:relative;z-index:1;letter-spacing:.02em;
+}
+.vg-dates,.vg-field,.vg-occ{border-radius:4px;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),inset 0 -1px 0 rgba(0,0,0,.08)}
+.vag .vg-bw .vg-btn{box-shadow:0 4px 10px rgba(0,0,0,.28);border-radius:4px}
+.vag .vg-bw .vg-btn:hover{box-shadow:0 6px 14px rgba(0,0,0,.34);transform:translateY(-1px)}
+
+/* Home cards / images */
+.vag .vg-room img{box-shadow:var(--sh-md);transition:transform .35s ease,box-shadow .35s ease}
+.vag .vg-room:hover img{transform:translateY(-4px);box-shadow:0 4px 8px rgba(20,30,40,.10),0 18px 36px rgba(20,30,40,.20)}
+.vag .vg-know{background:#fff;border-radius:6px;box-shadow:var(--sh-md)}
+.vag .vg-video-box{box-shadow:var(--sh-lg);border-radius:8px}
+.vag .vg-gal-grid img{box-shadow:var(--sh-md);transition:transform .35s ease,box-shadow .35s ease}
+.vag .vg-gal-grid img:hover{transform:translateY(-3px);box-shadow:0 4px 8px rgba(20,30,40,.10),0 16px 32px rgba(20,30,40,.20)}
+.vag .vg-badge{box-shadow:var(--sh-md)}
+.vag .vg-rev-in{border-radius:8px;box-shadow:var(--sh-md)}
+.vag .vg-btn{box-shadow:0 3px 8px rgba(29,42,57,.25)}
+.vag .vg-btn:hover{box-shadow:0 6px 14px rgba(29,42,57,.32)}
+.vag .vg-play{box-shadow:0 8px 20px rgba(0,0,0,.4)}
+
+/* Other pages */
+.rm .rm-card{box-shadow:var(--sh-md);transition:transform .3s ease,box-shadow .3s ease}
+.rm .rm-card:hover{transform:translateY(-3px);box-shadow:var(--sh-lg)}
+.ct .ct-panel{border-radius:8px;box-shadow:var(--sh-lg)}
+.ct .ct-map iframe{border-radius:8px;box-shadow:var(--sh-md)}
+.ab .ab-photo{box-shadow:var(--sh-md)}
+.gl .gl-item{box-shadow:var(--sh-sm)}
+
+/* =========================================================
+   MOBILE — booking box hide + perfect layout
+   ========================================================= */
+@media (max-width:800px){
+  /* Booking box mobile me nahi dikhega (sab pages par) */
+  .vg-bw,.rm .rm-bw,.ct .ct-bw,.ab .ab-bw,.am .am-bw,.gl .gl-bw{display:none!important}
+
+  /* Hero: sirf photo + text, neeche align */
+  .vg-hero,.rm .rm-hero,.ct .ct-hero,.ab .ab-hero,.am .am-hero,.gl .gl-hero{
+    min-height:270px;justify-content:flex-end;align-items:center;flex-direction:column;
+  }
+  .vg-hero::before,.ct .ct-hero::before,.ab .ab-hero::before,.am .am-hero::before,.gl .gl-hero::before{
+    content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.55));pointer-events:none;
+  }
+  .vg-hero>*,.ct .ct-hero>*,.ab .ab-hero>*,.am .am-hero>*,.gl .gl-hero>*{position:relative;z-index:1}
+  .vg-hero-text,.ct .ct-hero-text,.ab .ab-hero-text,.am .am-hero-text,.gl .gl-hero-text{padding:0 18px 20px;width:100%}
+  .vg-hero-text h2,.ct .ct-hero-text h2,.ab .ab-hero-text h2,.am .am-hero-text h2,.gl .gl-hero-text h2{font-size:clamp(1.25rem,5.6vw,1.6rem);line-height:1.2;margin-bottom:4px}
+  .vg-hero-text p,.ct .ct-hero-text p,.ab .ab-hero-text p,.am .am-hero-text p,.gl .gl-hero-text p{font-size:.9rem;line-height:1.4;margin-bottom:12px}
+  .rm .rm-hero{min-height:300px}
+  .rm .rm-hero-text{padding-bottom:56px}
+
+  /* Home sections */
+  .vag{font-size:15.5px}
+  .vg-intro{padding:24px 18px 36px}
+  .vg-intro h1{font-size:1.7rem;line-height:1.2}
+  .vg-intro h2{font-size:1.15rem;line-height:1.35}
+  .vg-rooms{padding:10px 18px 36px}
+  .vg-know-wrap{padding:0 18px 36px}
+  .vg-know{padding:14px 16px 12px}
+  .vg-know-row div{padding:0 12px}
+  .vg-know-row div:nth-child(odd){padding-left:0;border-left:0}
+  .vg-video{gap:22px;margin-top:30px}
+  .vg-loc,.vg-perks-sec{padding:14px 18px 30px}
+  .vg-loc ul{padding-left:22px}
+  .vg-awards{padding:30px 18px 16px}
+  .vg-gal{padding:16px 18px}
+  .vg-badges{gap:16px;margin:16px 0 30px}
+  .vg-badge{width:100%;max-width:300px}
+  .vag .vg-btn{padding:12px 26px}
+  .vg-room-grid{gap:38px 20px}
+  .vg-room h3{min-height:0}
+  .vg-perks{gap:22px;margin:26px 0 26px}
+  .vg-gal-mid{padding:0 0 6px}
+
+  /* Contact / Rooms / About / Amenities / Gallery paddings */
+  .ct .ct-intro,.ct .ct-form-sec,.ct .ct-loc,.rm .rm-intro,.rm .rm-cards,.rm .rm-amen-head,.rm .rm-amen-grid{padding-left:18px;padding-right:18px}
+  .ct .ct-map iframe{height:300px}
+  .rm .rm-card h3{font-size:1.35rem}
+  .rm .rm-card .rm-btn{width:100%;text-align:center}
+
+  /* Never allow sideways scroll */
+  html,body{max-width:100%;overflow-x:hidden}
+  img,iframe,video{max-width:100%}
+}
+
+@media (max-width:560px){
+  .vg-h-teal,.vg-h-teal.vg-big{font-size:1.45rem}
+  .vag .vg-rev h3{font-size:1.15rem}
+  .vag .vg-rev-in{padding:18px 14px 14px}
+  .vag .vg-rev p{font-size:.9rem}
+  .vg-know-row{grid-template-columns:1fr 1fr}
+  .vg-know-row span{font-size:.98rem}
+  .vg-gal-grid{gap:12px}
+  .vg-perks div{align-items:center}
+  .vag .vg-room p{padding:0}
+  .vag .vg-room .vg-btn,.vag .vg-center .vg-btn,.vg-hero-text .vg-btn{width:100%;max-width:340px;text-align:center}
+  .ct .ct-panel{padding:22px 14px 26px}
+  .ct .ct-radios{flex-wrap:wrap;gap:12px 22px}
+}
+
+@media (max-width:380px){
+  .vag{font-size:15px}
+  .vg-hero-text h2{font-size:1.4rem}
+  .vg-intro h1{font-size:1.5rem}
+  .vg-gal-grid{grid-template-columns:1fr}
+  .vg-know-row{grid-template-columns:1fr;row-gap:12px}
+  .vg-know-row div{border-left:0!important;padding-left:0!important}
+}
+
+/* Touch devices: no sticky hover lifts */
+@media (hover:none){
+  .vag .vg-room:hover img,.vag .vg-gal-grid img:hover,.rm .rm-card:hover{transform:none}
+}
+
+/* Mobile: 'Book Now' bar ki height kam */
+@media (max-width:960px){
+  .m-book{padding:10px 16px;font-size:.9rem;letter-spacing:.1em;line-height:1.3}
+}
+@media (max-width:800px){
+  .vag .vg-hero-text .vg-btn{padding:9px 22px;font-size:.82rem}
+}

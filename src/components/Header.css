@@ -1,0 +1,36 @@
+.site-header{position:sticky;top:0;z-index:50;background:var(--main);color:#fff;transition:box-shadow .25s}
+.site-header.scrolled{box-shadow:0 6px 22px rgba(0,0,0,.2)}
+.topbar{background:rgba(0,0,0,.14);font-size:.8125rem}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:34px}
+.topbar a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:500}
+.topbar a:hover{text-decoration:underline}
+
+.mainbar{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:78px}
+.brand{display:block;flex:none}
+.brand img{height:58px;width:auto}
+
+.nav{display:flex;align-items:center;gap:4px}
+.nav a:not(.btn){position:relative;padding:10px 14px;font-size:.875rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;opacity:.92;transition:opacity .2s}
+.nav a:not(.btn)::after{content:'';position:absolute;left:14px;right:14px;bottom:2px;height:2px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nav a:not(.btn):hover,.nav a.active{opacity:1}
+.nav a:not(.btn):hover::after,.nav a.active::after{transform:scaleX(1)}
+.nav-cta{margin-left:14px;padding:11px 22px}
+
+.burger,.m-phone{display:none;align-items:center;justify-content:center;width:62px;align-self:stretch;border:0;border-left:1px solid rgba(255,255,255,.32);border-radius:0;background:none;color:#fff;cursor:pointer}
+.m-book{display:none}
+
+@media(max-width:960px){
+  .topbar{display:none}
+  .mainbar{min-height:62px;padding-inline:0 0;gap:0}
+  .brand{padding:0 var(--gutter)}
+  .brand img{height:44px}
+  .mainbar>.brand{margin-right:auto}
+  .burger,.m-phone{display:inline-flex}
+  .m-book{display:block;padding:17px 16px;background:var(--accent);color:#fff;text-align:center;text-decoration:none;text-transform:uppercase;letter-spacing:.12em;font-size:1.05rem;font-weight:500}
+  .nav{position:absolute;top:100%;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:0;padding:8px var(--gutter) 22px;background:var(--main);border-top:1px solid rgba(255,255,255,.2);box-shadow:0 18px 30px rgba(0,0,0,.2);max-height:calc(100vh - 62px);max-height:calc(100dvh - 62px);overflow-y:auto}
+  .menu-open .nav{display:flex}
+  .nav a:not(.btn){padding:15px 4px;font-size:.9375rem;border-bottom:1px solid rgba(255,255,255,.16)}
+  .nav a:not(.btn)::after{display:none}
+  .nav a.active{font-weight:700}
+  .nav-cta{margin:18px 0 0;padding:15px}
+}
