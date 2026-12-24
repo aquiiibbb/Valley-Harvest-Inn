@@ -126,7 +126,6 @@ export default function Amenities() {
         ))}
       </section>
 
-      {/* Photo strip */}
       <section className="am-strip">
         <div>
           <img src={remote('gym', 900)} alt="Fitness center" loading="lazy" onError={onImgErr('gym')} />
