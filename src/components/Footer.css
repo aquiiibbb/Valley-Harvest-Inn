@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@400;500;600;700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap');
 
 .site-footer.vagabond-footer {
-  background-color: var(--main, #b84a27) !important;
+  background-color: var(--main, #033a05) !important;
   color: #ffffff;
   font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   text-align: center;
@@ -62,7 +62,7 @@
 .vf-social-link:hover {
   transform: translateY(-1px);
   background: #ffffff;
-  color: var(--main, #b84a27);
+  color: var(--main, #033a05);
   border-color: #ffffff;
 }
 
@@ -91,7 +91,7 @@
   justify-content: center;
   gap: 9px;
   min-width: 390px;
-  background: linear-gradient(180deg, #4db0b6 0%, #3d989e 100%);
+  background: linear-gradient(180deg, #ffd633 0%, #fbcb0e 100%);
   color: #ffffff;
   text-decoration: none;
   padding: 6px 46px;
@@ -121,12 +121,12 @@
 
 .vf-ribbon-badge::before {
   left: -1px;
-  border-left: 12px solid var(--main, #b84a27);
+  border-left: 12px solid var(--main, #033a05);
 }
 
 .vf-ribbon-badge::after {
   right: -1px;
-  border-right: 12px solid var(--main, #b84a27);
+  border-right: 12px solid var(--main, #033a05);
 }
 
 .vf-ribbon-pin {
@@ -231,7 +231,7 @@
   padding: 0 26px;
   border: none;
   border-radius: 0 4px 4px 0;
-  background-color: #263645;
+  background-color: #fbcb0e;
   color: #ffffff;
   font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size: 12.5px;
@@ -244,7 +244,7 @@
 }
 
 .vf-submit-btn:hover {
-  background-color: #192530;
+  background-color: #e5b800;
 }
 
 .vf-sub-msg {
@@ -326,3 +326,6 @@
     padding: 0 20px;
   }
 }
+
+/* Brand colors: yellow ribbon / button par dark green text */
+.vf-ribbon-badge, .vf-ribbon-pin, .vf-submit-btn { color: var(--main); }

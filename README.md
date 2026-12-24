@@ -9,8 +9,8 @@ Header aur Footer — `src/components/` (`Header.jsx/.css`, `Footer.jsx/.css`).
 ## Kahan kya badlein
 - **Text, rooms, phone, email, address, reviews**: `src/data.js`
 - **Saari photos ke links**: `src/images.js` (Unsplash photo ID badlo). Link na chale to `public/images/` ki backup photo dikhti hai.
-- **Logo**: `src/assets/logo.png` (transparent, white). Tab icon: `public/favicon.png`
-- **Colors**: `src/styles.css` ke top par (`--main` header/footer ka orange)
+- **Logo**: `src/assets/logo.png` (transparent, full color). Tab icon: `public/favicon.png`
+- **Colors**: `src/styles.css` ke top par (`--main` footer/topbar ka dark green; `--leaf` light green, `--sun` yellow)
 - **Font**: Inter (Google Fonts, `index.html`)
 
 ## Dhyan dein

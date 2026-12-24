@@ -33,7 +33,7 @@ export default function Header({ page }) {
       </div>
       <div className="wrap mainbar">
         <a href="#/" className="brand" aria-label={`${hotel.name} – home`}>
-          <img src={logo} alt={hotel.name} width="170" height="66" />
+          <img src={logo} alt={hotel.name} width="900" height="542" />
         </a>
         <a className="m-phone" href={`tel:${hotel.phone.replace(/\s/g, '')}`} aria-label={`Call ${hotel.phone}`}><Icon name="phone" size={24} /></a>
         <button className="burger" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} aria-controls="main-nav" onClick={() => setOpen(!open)}>
