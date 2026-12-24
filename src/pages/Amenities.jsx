@@ -3,13 +3,7 @@ import './Amenities.css'
 
 import { remote, bg, onImgErr } from '../images'
 
-const know = [
-  ['Heated Pool', 'open 7 a.m. to 8 p.m.'],
-  ['Free On-Site Parking', 'with accessible spaces'],
-  ['No Resort Fee', 'on any stay, ever'],
-  ['El Capitan', 'our new restaurant and bar, opening December 2026'],
-  ['No Elevator', 'ADA rooms are on the ground floor'],
-]
+
 
 const blocks = [
   ['Heated Outdoor Pool', <>Grab some Miami sunshine on an oversized lounge chair, or take a dip in our 40-foot heated outdoor pool, home to our restored original mermaid and dolphin mosaic. Just keep an eye on the mermaid. She holds court at the bottom of the pool and can be a bit of an aquanista. The pool is open daily from 7 a.m. to 8 p.m., and an ADA-compliant pool lift is available on request.</>],
@@ -118,10 +112,8 @@ export default function Amenities() {
         <p>Arriving on a late flight or leaving for an <a href="#a">early cruise</a>? Our front desk is staffed 24 hours a day, so there’s a real person to hand you a key (and point you to the coffee). Planning something a little more social? Our <a href="#a">event room</a> is available for meetings and celebrations.</p>
         <p>Pro Tip: Don’t overpay. <a href="#book">Book direct and save!</a></p>
 
-        <h6>GOOD TO KNOW</h6>
-        <div className="am-know">
-          {know.map(([t, d]) => <div key={t}><b>{t}</b><span>{d}</span></div>)}
-        </div>
+        
+       
       </section>
 
       {/* Amenity blocks */}
